@@ -1,0 +1,7 @@
+StudentID,Grade,Feedback,Age,Marks,Height,Temperature,Salary
+S01,A,Good,20,85,165.5,36.5,25000
+S02,B,Average,21,78,170.2,37.0,27000
+S03,A,Excellent,20,92,172.0,36.8,30000
+S04,C,Poor,22,65,160.0,38.1,22000
+S05,B,Good,21,78,168.4,37.2,26000
+S06,A,Excellent,23,90,175.6,36.9,32000
